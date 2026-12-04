@@ -45,3 +45,8 @@ form .primary{width:100%;margin-top:8px}
 .viewer img{max-width:94vw;max-height:78vh;object-fit:contain;background:#fff;border-radius:8px}
 .viewer-bar{display:flex;gap:14px;margin-top:14px}
 .viewer-bar button:not(.primary){background:#fff3;color:#fff;border:0;border-radius:12px;font-size:28px;width:52px}
+
+/* Keep the order button clear of the Netlify badge (bottom-right) */
+.bar{justify-content:flex-start;padding-right:170px}
+.bar #openForm{order:-1}
+@media(max-width:480px){.bar{padding-right:130px}.bar .count{font-size:14px}}
