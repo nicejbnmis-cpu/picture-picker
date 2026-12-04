@@ -1,0 +1,9 @@
+{
+  "shopName": "Daily Deals BD",
+  "title": "আপনার পছন্দের ছবি বেছে নিন",
+  "subtitle": "যে ছবিগুলো দিয়ে রঙ করার পেজ চান, সেগুলোতে ট্যাপ করুন। তারপর নিচে নাম লিখে Submit করুন।",
+  "driveFolderLink": "PASTE_YOUR_GOOGLE_DRIVE_FOLDER_LINK_HERE",
+  "maxSelect": 0,
+  "askPhone": true,
+  "thankYou": "ধন্যবাদ! আপনার পছন্দ আমরা পেয়েছি। শীঘ্রই ইনবক্সে যোগাযোগ করা হবে।"
+}

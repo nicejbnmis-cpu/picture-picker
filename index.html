@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ছবি বেছে নিন</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Netlify reads this hidden form at deploy time. Do not delete it. -->
+<form name="picture-order" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="customer_name"><input name="phone"><input name="picture_count">
+  <textarea name="pictures"></textarea><textarea name="picture_links"></textarea><textarea name="note"></textarea>
+  <input name="bot-field">
+</form>
+
+<header class="top">
+  <div class="shop" id="shop"></div>
+  <h1 id="title">আপনার পছন্দের ছবি বেছে নিন</h1>
+  <p id="subtitle"></p>
+</header>
+
+<nav class="tabs" id="tabs" hidden></nav>
+
+<main>
+  <div id="status" class="status">ছবি লোড হচ্ছে…</div>
+  <div id="groups"></div>
+</main>
+
+<div class="bar" id="bar">
+  <div class="count"><b id="count">0</b> টি ছবি বাছাই করা হয়েছে</div>
+  <button id="openForm" disabled>পরের ধাপ →</button>
+</div>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-card">
+    <button class="x" id="closeForm" aria-label="বন্ধ">×</button>
+    <h2>আপনার তথ্য দিন</h2>
+    <div class="picked" id="picked"></div>
+    <form id="orderForm" autocomplete="on">
+      <label>আপনার নাম <span class="req">*</span>
+        <input id="fName" name="customer_name" required maxlength="80" placeholder="যেমন: রহিমা আক্তার">
+      </label>
+      <label id="phoneWrap">মোবাইল নম্বর বা Facebook নাম (ঐচ্ছিক)
+        <input id="fPhone" name="phone" maxlength="80" placeholder="01XXXXXXXXX">
+      </label>
+      <label>কিছু বলার থাকলে (ঐচ্ছিক)
+        <textarea id="fNote" name="note" rows="2" maxlength="500"></textarea>
+      </label>
+      <p class="err" id="err" hidden></p>
+      <button type="submit" id="submitBtn" class="primary">Submit করুন</button>
+    </form>
+  </div>
+</div>
+
+<div class="sheet" id="done" hidden>
+  <div class="sheet-card center">
+    <div class="tick">✓</div>
+    <h2 id="thanks">ধন্যবাদ!</h2>
+    <button id="again" class="primary">আবার বাছাই করুন</button>
+  </div>
+</div>
+
+<div class="viewer" id="viewer" hidden>
+  <img id="viewImg" alt="">
+  <div class="viewer-bar">
+    <button id="viewPrev">‹</button>
+    <button id="viewToggle" class="primary">বাছাই করুন</button>
+    <button id="viewNext">›</button>
+  </div>
+  <button class="x light" id="viewClose" aria-label="বন্ধ">×</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
